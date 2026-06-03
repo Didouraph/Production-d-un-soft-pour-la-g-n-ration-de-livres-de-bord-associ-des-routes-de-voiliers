@@ -1,0 +1,28 @@
+00 wakesize : 40.0
+01 conesize : 280.0
+02 endcone : 20.0
+03 epsilon : 5.0
+04 pangle : 5.0
+05 ptime : 1.0
+06 maxpoints : 360.0
+07 maxfinish : 1.0
+08 fullangle : 0
+09 polar : c:\Users\Raphaël\Documents\TAL 2026\Production d'un soft pour la génération de livres de bord associé à des routes de voiliers\imoca2015.dat
+10 generation : 500
+11 popsize : 100
+12 topsis : 0.5|0.5
+13 reductiontaille : 1.0
+14
+15 destination_lat : 43.2775
+16 destination_lon : -8.3815
+17
+18 start_lat : 46.3187
+19 start_lon : -2.2708
+20
+21 voisinage : 32
+22
+23 date_start : 2024-11-10 16:30:00
+24
+25 outFolder : setNAMOA_1_32/#1/res
+26 outSolutions : setNAMOA_1_32/#1/res/out
+27 gribfile : grib/2023_11_30_18.grb
